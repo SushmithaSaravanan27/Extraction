@@ -1,0 +1,1 @@
+In USD million Q4CY25 % of Revenue Q3CY25 % of Revenue Americas 289 74.2% 298 75.6% Europe 76 19.4% 75 18.9% Asia Pacific 25 6.4% 22 5.5% Total Revenue 389 100.0% 395 100.0% Q4CY24* 282 69 22 372 % of Revenue 75.6% 18.4% 6.0% 100.0%

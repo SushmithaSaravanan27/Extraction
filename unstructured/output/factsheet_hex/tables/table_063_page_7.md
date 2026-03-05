@@ -1,0 +1,1 @@
+In USD million CY25 % of Revenue CY24 IT Services 1,306 85.0% 1,206 BPS 185 12.0% 179 Others 47 3.0% 44 Total Revenue 1,537 100.0% 1,429 % of Revenue 84.4% 12.6% 3.1% 100.0%

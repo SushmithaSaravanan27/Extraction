@@ -1,0 +1,1 @@
+Q4CY25 Q3CY25 Q4CY24 CY25 CY24 Top 5 customers 25.9% 26.0% 25.7% 25.9% 25.7% Top 10 customers 36.4% 37.0% 35.8% 36.4% 35.8% Top 20 customers 49.8% 50.3% 49.7% 49.8% 49.7%

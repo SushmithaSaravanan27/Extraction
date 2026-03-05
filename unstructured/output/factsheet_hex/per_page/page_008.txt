@@ -1,0 +1,11 @@
+Key Client and Operational Metrics
+HEXAWARE
+Customer Concentration(1)
+Q4CY25 Q3CY25 Q4CY24 CY25 CY24 Top 5 customers 25.9% 26.0% 25.7% 25.9% 25.7% Top 10 customers 36.4% 37.0% 35.8% 36.4% 35.8% Top 20 customers 49.8% 50.3% 49.7% 49.8% 49.7%
+Client Pyramid(2)
+Q4CY25 Q3CY25 Q4CY24 CY25 CY24 $75 million + 3 3 3 3 3 $50 million + 4 4 3 4 3 $20 million + 16 15 15 16 15 $10 million + 32 30 31 32 31 $5 million + 65 65 61 65 61 $1 million + 192 199 186 192 186
+Key Employee Metrics
+Q4CY25 Q3CY25 Q4CY24 CY25 CY24 # of IT business professionals 22,493 21,908 20,475 22,493 20,475 # of BPS business professionals 11,351 11,682 11,834 11,351 11,834 Total Headcount 33,844 33,590 32,309 33,844 32,309 Voluntary Attrition rate for IT service line(3) 11.0% 11.4% 10.8% 11.0% 10.8% Utilization rate for IT(4) 80.8% 83.8% 81.6% 82.6% 82.3%
+Notes: (1) Revenue by customer group (top 5, top 10 and top 20) is revenue derived by our Company from these customer groups on TTM basis preceding the relevant date. (2) Client Pyramid is calculated as number of active clients for respective period based on the revenue earned from these customers in the last twelve months preceding the relevant date. (3) Total number of IT business professionals and support function professionals who left the company voluntarily during a period divided by average number of IT business professionals and support function professionals during the period computed on TTM basis. (4) Total hours spent by IT business professionals on customer billed assignments divided by the total available base hours. IT business professionals designated as Mavericks (campus hires) are included in the utilization computation after completion of an initial period of training of up to four months.
+© 2026 Hexaware Technologies
+8

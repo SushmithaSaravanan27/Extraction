@@ -1,0 +1,1 @@
+Q4CY25 Q3CY25 Q4CY24 CY25 CY24 $75 million + 3 3 3 3 3 $50 million + 4 4 3 4 3 $20 million + 16 15 15 16 15 $10 million + 32 30 31 32 31 $5 million + 65 65 61 65 61 $1 million + 192 199 186 192 186

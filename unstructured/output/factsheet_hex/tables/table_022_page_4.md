@@ -1,0 +1,1 @@
+In INR million Q4CY25 % of Revenue Q3CY25 % of Revenue Americas 25,793 74.2% 26,323 75.6% Europe 6,762 19.4% 6,602 19.0% Asia Pacific 2,227 6.4% 1,911 5.5% Total Revenue 34,782 100.0% 34,836 100.0% Q4CY24* 23,859 5,804 1,881 31,544 % of Revenue 75.6% 18.4% 6.0% 100.0%

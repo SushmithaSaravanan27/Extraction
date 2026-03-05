@@ -1,0 +1,13 @@
+HEXAWARE
+Other Key Metrics
+[
+eysSlesOutstanaing(s)
+Days Sales Outstanding (DSO)
+|
+# of Days Q4CY25 Q3CY25 Q4CY24 DSO - Billed 38 37 38 DSO - Unbilled 29 36 27 CY25* 38 29 CY24* 38 27
+]
+USD / INR Exchange Rate
+Q4CY25 Q3CY25 Q4CY24 Period Closing Rate 89.88 88.79 85.62 Period Average Rate 89.37 88.19 84.73 CY25 89.88 87.34 CY24 85.62 83.77
+*Billed and Unbilled DSO considering trailing 12M INR revenue numbers would be 39 and 29 for CY24 and 39 and 30 for CY25.
+© 2026 Hexaware Technologies
+9

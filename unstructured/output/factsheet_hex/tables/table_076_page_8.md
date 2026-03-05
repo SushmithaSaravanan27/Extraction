@@ -1,0 +1,1 @@
+Q4CY25 Q3CY25 Q4CY24 CY25 CY24 # of IT business professionals 22,493 21,908 20,475 22,493 20,475 # of BPS business professionals 11,351 11,682 11,834 11,351 11,834 Total Headcount 33,844 33,590 32,309 33,844 32,309 Voluntary Attrition rate for IT service line(3) 11.0% 11.4% 10.8% 11.0% 10.8% Utilization rate for IT(4) 80.8% 83.8% 81.6% 82.6% 82.3%

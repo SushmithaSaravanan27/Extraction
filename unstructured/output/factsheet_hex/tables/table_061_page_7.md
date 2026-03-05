@@ -1,0 +1,1 @@
+In USD million CY25 % of Revenue CY24* Americas 1,157 75.3% 1,057 Europe 291 18.9% 282 Asia Pacific 89 5.8% 90 Total Revenue 1,537 100.0% 1,429 % of Revenue 74.0% 19.7% 6.3% 100.0%

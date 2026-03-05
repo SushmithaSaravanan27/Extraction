@@ -1,0 +1,1 @@
+In INR million CY25 % of Revenue CY24 IT Services 1,14,097 85.0% 1,01,038 BPS 16,116 12.0% 15,044 Others 4,091 3.0% 3,662 Total Revenue 1,34,304 100.0% 1,19,744 % of Revenue 84.4% 12.6% 3.1% 100.0%

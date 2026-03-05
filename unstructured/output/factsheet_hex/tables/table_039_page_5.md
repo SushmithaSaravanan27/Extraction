@@ -1,0 +1,1 @@
+In INR million CY25 % of Revenue CY24 Onshore IT Services 60,096 52.7% 56,968 Offshore IT Services 54,001 47.3% 44,070 Total Revenue 1,14,097 100.0% 1,01,038 % of Revenue 56.4% 43.6% 100.0%

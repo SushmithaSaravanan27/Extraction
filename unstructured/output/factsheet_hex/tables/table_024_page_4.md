@@ -1,0 +1,1 @@
+In INR million Q4CY25 % of Revenue Q3CY25 % of Revenue IT Services 29,732 85.5% 29,179 83.8% BPS 4,093 11.8% 4,071 11.7% Others 957 2.8% 1,586 4.6% Total Revenue 34,782 100.0% 34,836 100.0% Q4CY24 26,592 4,084 868 31,544 % of Revenue 84.3% 12.9% 2.8% 100.0%

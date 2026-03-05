@@ -1,0 +1,1 @@
+In INR million Q4CY25 % of Revenue Q3CY25 % of Revenue Onshore IT Services 15,431 51.9% 14,929 51.2% Offshore IT Services 14,301 48.1% 14,250 48.8% Total Revenue 29,732 100.0% 29,179 100.0% Q4CY24 14,969 11,623 26,592 % of Revenue 56.3% 43.7% 100.0%

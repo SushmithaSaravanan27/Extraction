@@ -1,0 +1,1 @@
+In USD million CY25 % of Revenue CY24 Onshore IT Services 688 52.7% 680 Offshore IT Services 618 47.3% 526 Total Revenue 1,306 100.0% 1,206 % of Revenue 56.4% 43.6% 100.0%

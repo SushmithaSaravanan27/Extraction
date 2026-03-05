@@ -1,0 +1,1 @@
+In USD million Q4CY25 % of Revenue Q3CY25 % of Revenue IT Services 333 85.5% 331 83.8% BPS 46 11.8% 46 11.7% Others 11 2.7% 18 4.5% Total Revenue 389 100.0% 395 100.0% Q4CY24 314 48 10 372 % of Revenue 84.3% 12.9% 2.7% 100.0%

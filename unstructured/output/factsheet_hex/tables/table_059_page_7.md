@@ -1,0 +1,1 @@
+In USD million CY25 % of Revenue CY24* Financial Services 462 30.1% 406 Healthcare and Insurance 324 21.1% 302 Manufacturing and Consumer 238 15.5% 235 High Tech and Professional Services 249 16.2% 247 Banking 134 8.7% 125 Travel and Transportation 130 8.4% 115 Total Revenue 1,537 100.0% 1,429 % of Revenue 28.4% 21.2% 16.4% 17.3% 8.7% 8.1% 100.0%
